@@ -1,19 +1,19 @@
 # Rot report: Underscore
 
-`README.md` · **FRESH** · run 2026-12-07T12:20:21Z · image `python:3.12-slim` · engine docker
+`README.md` · **FRESH** · run 2026-12-15T09:54:46Z · image `python:3.12-slim` · engine docker
 
 | # | line | status | time | detail |
 |---|---|---|---|---|
-| 1 | 55 | works | 0.8s |  |
+| 1 | 55 | works | 0.6s |  |
 | 2 | 62 | skipped |  |  |
-| 3 | 69 | output differs | 27.9s | same exit code, different output (nothing documented; informational) |
+| 3 | 69 | output differs | 27.0s | same exit code, different output (nothing documented; informational) |
 | 4 | 80 | skipped |  |  |
 | 5 | 117 | skipped |  |  |
 | 6 | 131 | skipped |  |  |
 | 7 | 160 | skipped |  |  |
-| 8 | 203 | works | 10.9s |  |
+| 8 | 203 | works | 11.2s |  |
 | 9 | 211 | skipped |  |  |
-| 10 | 243 | output differs | 12.2s | same exit code, different output (nothing documented; informational) |
+| 10 | 243 | output differs | 11.2s | same exit code, different output (nothing documented; informational) |
 
 works: 2, skipped: 6, output differs: 2
 
