@@ -1,26 +1,26 @@
 # Rot report: Underscore
 
-`README.md` · **FRESH** · run 2026-12-21T21:01:44Z · image `python:3.12-slim` · engine docker
+`README.md` · **FRESH** · run 2026-12-28T22:17:00Z · image `python:3.12-slim` · engine docker
 
 | # | line | status | time | detail |
 |---|---|---|---|---|
-| 1 | 55 | works | 0.7s |  |
+| 1 | 55 | works | 0.9s |  |
 | 2 | 62 | skipped |  |  |
-| 3 | 69 | output differs | 33.0s | same exit code, different output (nothing documented; informational) |
+| 3 | 69 | output differs | 36.5s | same exit code, different output (nothing documented; informational) |
 | 4 | 80 | skipped |  |  |
 | 5 | 117 | skipped |  |  |
 | 6 | 131 | skipped |  |  |
 | 7 | 160 | skipped |  |  |
-| 8 | 203 | works | 12.8s |  |
+| 8 | 203 | works | 13.8s |  |
 | 9 | 211 | skipped |  |  |
-| 10 | 243 | output differs | 16.3s | same exit code, different output (nothing documented; informational) |
+| 10 | 243 | output differs | 17.5s | same exit code, different output (nothing documented; informational) |
 
 works: 2, skipped: 6, output differs: 2
 
 ### Block 3 (line 69): output differs
 
 ```diff
-@@ -9,175 +9,178 @@
+@@ -9,175 +9,180 @@
   Preparing editable metadata (pyproject.toml): finished with status 'done'
 -Collecting numpy>=1.24 (from rawlslab-underscore==0.1.0rc1)
 - <masked> numpy-2.5.2-cp312-cp312-<masked> (<masked>)
